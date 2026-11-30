@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=64", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rpg-field-lab"
+version = "0.1.0"
+description = "A grid-based RPG sandbox for testing screen recognition, movement, combat, and loot on Windows"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "numpy>=1.23.5",
+    "opencv-python>=4.7",
+    "Pillow>=11.2.1",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
